@@ -28,7 +28,7 @@ Both models are support through direct calls within the plugin. Further informat
 
 # MethodChannel request
 
-If the app needs to get or set information in the Delta Chat Core (DCC) it calls one of the provided plugin methods. Every call related to a MethodChannels (https://docs.flutter.io/flutter/services/MethodChannel-class.html) is async and has to be handled that way (https://www.dartlang.org/guides/language/language-tour#asynchrony-support). For visualization please look int the Diagrams area below.
+If the app needs to get or set information in the Delta Chat Core (DCC) it calls one of the provided plugin methods. Every call related to a MethodChannels (https://docs.flutter.io/flutter/services/MethodChannel-class.html) is async and has to be handled that way (https://www.dartlang.org/guides/language/language-tour#asynchrony-support). For visualization please look into the Diagrams area below.
 
 * A method call always produces an answer, but it can be null. Answers for e.g. setters will be Future<void> and should be ignored by the caller
   * Returning a value is mandatory to provide the information to the caller if the async call is finished
