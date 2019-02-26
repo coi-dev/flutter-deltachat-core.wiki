@@ -68,6 +68,8 @@ If the app needs continuous information about data, e.g. for incoming new mails 
 
 ## Description
 
+https://github.com/open-xchange/flutter-deltachat-core/blob/develop/documentation/overview.png
+
 ![Description](https://github.com/open-xchange/flutter-deltachat-core/blob/develop/documentation/overview.png)
 
 ## MethodChannel flow
@@ -81,4 +83,3 @@ Simplified version of the MethodChannel flow provided by the plugin.
 Simplified version of the EventChannel flow provided by the plugin.
 
 ![EventChannel flow](https://github.com/open-xchange/flutter-deltachat-core/blob/develop/documentation/event-channel.png)
-This diagram describes the used colors in the following diagrams.
