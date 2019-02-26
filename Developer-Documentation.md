@@ -68,7 +68,7 @@ If the app needs continuous information about data, e.g. for incoming new mails 
 
 ## Description
 
-https://github.com/open-xchange/flutter-deltachat-core/blob/develop/documentation/overview.png
+This diagram describes the used colors in the following diagrams.
 
 ![Description](https://github.com/open-xchange/flutter-deltachat-core/blob/develop/documentation/overview.png)
 
