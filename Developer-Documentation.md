@@ -11,8 +11,8 @@ To upgrade the core perform the following actions:
 * Navigate to _delta_chat_core/android/jni/messenger-backend_
 * Checkout the version (e.g. _git checkout v0.40.0_)
 * Build the new core via NDK (add _/path/to/your/android-ndk-r14b_ to you PATH and execute the example project)
-* Verify the app is still working as intended, if problems occur they should be fixed immediately
-* As soon as everything is working commit and push to the Delta Chat Core Plugin repository (leave the messenger-backend folder)
+* Verify the app is still working as intended
+* As soon as everything is working, commit and push to the Flutter Delta Chat Core Plugin repository (leave the messenger-backend folder)
 
 # API
 
