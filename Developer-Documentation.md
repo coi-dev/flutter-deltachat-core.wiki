@@ -2,7 +2,7 @@ The Flutter Delta Chat Core plugin is a Flutter plugin (https://flutter.io/docs/
 
 # Usage
 
-The DCC is integrated as a sub module within the Delta Chat Core Plugin. To avoid compatibility problems a specific tag / release is always used instead of the latest development release on master.
+The DCC is integrated as a sub module within the Delta Chat Core Plugin. To avoid compatibility problems a specific tag / release is always used instead of the latest development version on master.
 
 To upgrade the core perform the following actions:
 
