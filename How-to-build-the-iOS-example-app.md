@@ -1,4 +1,4 @@
-![stability-wip](https://img.shields.io/badge/HOWTO-work_in_progress-lightgrey.svg)
+![stability-wip](https://img.shields.io/badge/HowTo-work_in_progress-lightgrey.svg)
 
 ## Clone flutter-deltachat-core Plugin
 
