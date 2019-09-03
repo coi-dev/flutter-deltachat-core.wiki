@@ -25,3 +25,5 @@ open example/ios/Runner.xcworkspace
 ```
 
 to open the Xcode workspace. In project navigator select the `Pods` project and then its `delta_chat_core` target.
+
+![libdeltachat](https://user-images.githubusercontent.com/871198/64189591-dfeead00-ce74-11e9-8bef-b0333d682536.jpg)
