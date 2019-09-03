@@ -18,7 +18,7 @@ flutter packages get
 cd example/ios && pod install
 ```
 
-## Configure Xcode
+## Configure Example App in Xcode
 
 In Terminal run:
 
