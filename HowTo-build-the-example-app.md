@@ -1,7 +1,4 @@
-# HowTo build the example app
-
-## iOS
-### Clone Coi Example App
+## Clone Coi Example App
 
 In order to build and test the example app you should do some steps beforehand.
 
@@ -19,6 +16,6 @@ flutter packages get
 cd example/ios && pod install
 ```
 
-### Configure Xcode
+## Configure Xcode
 
 Open `example/ios/Runner.xcworkspace`
