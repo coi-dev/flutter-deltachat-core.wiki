@@ -1,4 +1,4 @@
-## Clone Coi Example App
+## Clone flutter-deltachat-core Plugin
 
 In order to build and test the example app you should do some steps beforehand. Open your Terminal and execute the following commands step by step:
 
@@ -18,4 +18,4 @@ cd example/ios && pod install
 
 ## Configure Xcode
 
-Open `example/ios/Runner.xcworkspace`
+Open `example/ios/Runner.xcworkspace` with Xcode. In project navigator select the `Pods` project and then its `delta_chat_core` target.
