@@ -29,3 +29,7 @@ to open the Xcode workspace. In project navigator select the `Pods` project and 
 ![libdeltachat](https://user-images.githubusercontent.com/871198/64189902-820e9500-ce75-11e9-9d88-b37a0ffd50f2.jpg)
 
 Drag the `libdeltachat.a` item from Project Navigator to `Linked Frameworks and Libraries`.
+
+Open the `Build Settings` tab and search for `Library Search Paths`. Double click the entry and drag the `Classes` item from Project Navigator into the popup.
+
+![libdeltachat2](https://user-images.githubusercontent.com/871198/64190399-969f5d00-ce76-11e9-8c7d-2a62d196b7f6.jpg)
