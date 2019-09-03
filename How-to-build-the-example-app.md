@@ -1,6 +1,6 @@
 ## Clone Coi Example App
 
-In order to build and test the example app you should do some steps beforehand.
+In order to build and test the example app you should do some steps beforehand. Open your Terminal and execute the following commands step by step:
 
 ```
 git clone git@github.com:open-xchange/flutter-deltachat-core.git
