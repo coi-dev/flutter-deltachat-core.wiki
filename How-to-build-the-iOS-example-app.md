@@ -23,7 +23,7 @@ cd example/ios && pod install
 In Terminal run:
 
 ```
-open example/ios/Runner.xcworkspace
+open Runner.xcworkspace
 ```
 
 to open the Xcode workspace. In project navigator select the `Pods` project and then its `delta_chat_core` target.
