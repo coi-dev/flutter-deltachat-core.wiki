@@ -33,3 +33,6 @@ Drag the `libdeltachat.a` item from Project Navigator to `Linked Frameworks and 
 Open the `Build Settings` tab and search for `Library Search Paths`. Double click the entry and drag the `Classes` item from Project Navigator into the popup.
 
 ![libdeltachat2](https://user-images.githubusercontent.com/871198/64190399-969f5d00-ce76-11e9-8c7d-2a62d196b7f6.jpg)
+
+Now you're done. 🎉  
+You should be able to build and run the example application.
