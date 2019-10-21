@@ -27,14 +27,14 @@ In terminal change the directory to `ios/Libraries/delta_chat_core/` relative to
 git pull
 ```
 
-## Build Delta Chat Core Library
+## Build Delta Chat Core
 Leave the `delta_chat_core/` directory and execute the build script to create `libdeltachat.a`:
 
 ```
 cd ../ && ./build_core.sh
 ```
 
-Now the shell script [`build_core.sh`](https://github.com/open-xchange/flutter-deltachat-core/blob/develop/ios/Libraries/build_core.sh) is excuted. So, this will take a while. You can standup to have a break, walk into the kitchen to grab a _coffee|tea|glas of water|~~Whiskey~~Lemon Soda|Whatever_, or you browse to [Cancer Research Institute](https://www.cancerresearch.org/join-the-cause/donate) to donate for cancer research.
+Now the shell script [`build_core.sh`](https://github.com/open-xchange/flutter-deltachat-core/blob/develop/ios/Libraries/build_core.sh) is excuted. So, this will take a while. You can standup to have a break, walk into the kitchen to grab a _Coffee|Tea|Glas of Water|~~Whiskey~~Lemon Soda|Whatever_, or you browse to [Cancer Research Institute](https://www.cancerresearch.org/join-the-cause/donate) to donate for cancer research.
 
 If the build script is done and everything is fine, then you should read something like that in your terminal:
 
