@@ -13,3 +13,5 @@ Leave the `delta_chat_core/` directory and execute the build script to build `li
 ```
 cd ../ && ./build_core.sh
 ```
+
+This will execute the build script `[build_core.sh](https://github.com/open-xchange/flutter-deltachat-core/blob/develop/ios/Libraries/build_core.sh)`.
