@@ -28,7 +28,7 @@ open Runner.xcworkspace
 
 to open the Xcode workspace. In project navigator select the `Pods` project and then its `delta_chat_core` target.
 
-![libdeltachat](https://user-images.githubusercontent.com/871198/64361804-91c0e180-d00d-11e9-92c7-ab275c0e76cc.png)
+![libdeltachat](https://user-images.githubusercontent.com/871198/67193377-7c551a80-f3f5-11e9-8613-247b5e4b77ef.png)
 
 Drag the `libdeltachat.a` item from Project Navigator to `Linked Frameworks and Libraries`.
 
