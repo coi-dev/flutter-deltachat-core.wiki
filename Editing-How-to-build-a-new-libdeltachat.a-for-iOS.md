@@ -28,10 +28,10 @@ git pull
 ```
 
 ## Build Delta Chat Core Library
-Leave the `delta_chat_core/` directory and execute the build script to build `libdeltachat.a`:
+Leave the `delta_chat_core/` directory and execute the build script to create `libdeltachat.a`:
 
 ```
 cd ../ && ./build_core.sh
 ```
 
-This will execute [`build_core.sh`](https://github.com/open-xchange/flutter-deltachat-core/blob/develop/ios/Libraries/build_core.sh). 
+Now the shell script [`build_core.sh`](https://github.com/open-xchange/flutter-deltachat-core/blob/develop/ios/Libraries/build_core.sh) is excuted. So, this will take a while. You can standup to have a break, walk into the kitchen to grab coffee|tea|glas of water|~~Whiskey~~Lemon Soda|Whatever, or you browse to [Cancer Research Institute](https://www.cancerresearch.org/join-the-cause/donate) to donate for cancer research.
