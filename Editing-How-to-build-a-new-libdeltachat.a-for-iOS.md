@@ -15,7 +15,7 @@ $ ~ rustc --version
 rustc 1.36.0 (a53f9df32 2019-07-03)
 ```
 
-there is nothing more to do regarding Rust. Otherwise, if it's missing then execute this command in your terminal:
+there is nothing more to do regarding Rust. Otherwise, if it's missing, execute this command in your terminal:
 
 ```
 curl https://sh.rustup.rs -sSf | sh
