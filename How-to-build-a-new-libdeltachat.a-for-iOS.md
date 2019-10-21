@@ -1,1 +1,1 @@
-## How to build a new libdeltachat.a for iOS
+## How to build a new `libdeltachat.a` for iOS
