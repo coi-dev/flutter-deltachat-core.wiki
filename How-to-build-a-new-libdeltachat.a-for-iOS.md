@@ -1,8 +1,8 @@
-### Preparations
+## Preparations
 
 `libdeltachat.a` is based on and built from the [Delta Chat Core](https://github.com/open-xchange/deltachat-core-rust/tree/coi-metadata). Sometimes you need to build your own version based on a specific branch or with your own additions.
 
-To build your own version of `libdeltachat.a` you should have installed the Rust toolchain before. You can check if it's installed by simply execute this command:
+To build your own version of `libdeltachat.a` you should have installed the Rust toolchain before. You can check if it's installed by simply execute the command:
 
 ```
 rustc --version
@@ -15,18 +15,19 @@ $ ~ rustc --version
 rustc 1.36.0 (a53f9df32 2019-07-03)
 ```
 
-then nothing to do regarding Rust. Otherwise, if it's missing then execute this command in your terminal:
+there is nothing more to do regarding Rust. Otherwise, if it's missing then execute this command in your terminal:
 
 ```
 curl https://sh.rustup.rs -sSf | sh
 ```
 
-In terminal change the directory to `ios/Libraries/delta_chat_core/` relative to the `flutter-deltachat-core` plugin. Update the plugin by executing the command:
+In terminal change the directory to `ios/Libraries/delta_chat_core/` relative to the `flutter-deltachat-core` plugin path. Update the plugin by executing the command:
 
 ```
 git pull
 ```
 
+## Build Delta Chat Core Library
 Leave the `delta_chat_core/` directory and execute the build script to build `libdeltachat.a`:
 
 ```
