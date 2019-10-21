@@ -11,5 +11,5 @@ git pull
 Leave the `delta_chat_core/` directory and execute the build script to build `libdeltachat.a`:
 
 ```
-de ../ && ./build_core.sh
+cd ../ && ./build_core.sh
 ```
