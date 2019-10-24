@@ -14,19 +14,5 @@ flutter packages get
 cd example/ios && pod install
 ```
 
-## Configure Example App in Xcode
-
-In Terminal run:
-
-```
-open Runner.xcworkspace
-```
-
-to open the Xcode workspace. In project navigator select the `Pods` project and then its `delta_chat_core` target. Switch to tab _"Build Phases"_, and expand the row _"Link Binariy with Libraries"_.
-
-![libdeltachat](https://user-images.githubusercontent.com/871198/67193377-7c551a80-f3f5-11e9-8613-247b5e4b77ef.png)
-
-Drag the `libdeltachat.a` item from Project Navigator to the list of _"Link Binariy with Libraries"_.
-
 Now you're done. 🎉  
 You should be able to build and run the example application.
