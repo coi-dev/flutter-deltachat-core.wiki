@@ -68,9 +68,9 @@ To be able to build for specific platforms some tools must be installed beside t
 
 ### Android
 
-#### Native Development Kit (NDK)
+Android requires an installation of the [NDK](https://developer.android.com/ndk). You can either manually download it or install it via the [Android Studio SDK manager](https://developer.android.com/studio/intro/update#sdk-manager). It's preferable to use [Android Studio](Android Studio) as it provides numerous tools to simplify managing the tooling around the Android platform.
 
-Android requires an installation of the [NDK](https://developer.android.com/ndk). You can either manually download it or install it via the [Android Studio SDK manager](https://developer.android.com/studio/intro/update#sdk-manager).
+#### Native Development Kit (NDK)
 
 Launch the SDK Manger by selecting _Configure_/_Tools_ &rarr; _SDK Manager_. In the tab _SDK Tools_, select _NDK (Side by side)_ and install it. After the download is finished, the log window should contain a line like
 
