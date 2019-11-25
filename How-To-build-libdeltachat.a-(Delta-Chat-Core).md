@@ -124,3 +124,25 @@ That's all building `libdeltachat.a`. The library is placed in the appropriate d
 ### Errors
 
 If an error occurs the script should give a hint how to fix the actual problem. If this is the case please proceed with executing the given hint. If the `cargo` build process itself fails, please verify your [rust / cargo configuration](https://github.com/open-xchange/flutter-deltachat-core/wiki/How-To-build-libdeltachat.a-for-iOS/_edit#targets) is setup correctly.
+
+# Test rust core changes
+
+If you want to test Rust code which you modified locally, then you also need check out the corresponding Rust sources, preferably into the same directory:
+
+```shell
+git clone -b coi-metadata https://github.com/open-xchange/deltachat-core-rust.git
+git clone -b interruptible-idle https://github.com/open-xchange/rust-imap.git
+git clone -b metadata https://github.com/open-xchange/tokio-imap.git
+```
+
+The branches might change in the future, and you will of course use other branches while working on your code. If you are not going to modify a dependency, then you don't need to check it out.
+
+To use the checked out sources in the app, replace the Git submodule with a symlink to the separate workspace:
+
+```shell
+cd $GIT/flutter-deltachat-core
+rmdir delta_chat_core
+ln -s ../deltachat-core-rust
+```
+
+Take care to never commit this change to Git!
