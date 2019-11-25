@@ -144,7 +144,7 @@ To use the checked out sources in the app, replace the Git submodule with a syml
 ```shell
 cd $GIT/flutter-deltachat-core
 rmdir delta_chat_core
-ln -s ../deltachat-core-rust
+ln -s ../delta_chat_core
 ```
 
 Take care to never commit this change to Git!
