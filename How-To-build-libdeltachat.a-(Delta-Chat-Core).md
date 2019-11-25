@@ -57,7 +57,7 @@ ar     = "x86_64-linux-android-ar"
 linker = "x86_64-linux-android21-clang"
 ```
 
-The first line contains relative paths and is only necessary if locally modified dependencies of `deltachat-core-rust` are used. The path to the local `deltachat-core-rust` itself was specified by the symlink in [Rust and Flutter](#rust-and-flutter). Currently, this method of overwriting dependencies prints a warning, and might stop working in the future. [Cargo issue #6713](https://github.com/rust-lang/cargo/issues/6713) hopefully provides a better solution until then.
+The first line contains relative paths and is only necessary if locally modified dependencies of `deltachat-core-rust` are used. The path to the local `deltachat-core-rust` itself was specified by the symlink in [Local rust core changes](#local-rust-core-changes). Currently, this method of overwriting dependencies prints a warning, and might stop working in the future. [Cargo issue #6713](https://github.com/rust-lang/cargo/issues/6713) hopefully provides a better solution until then.
 
 The rest of the file relies on the `PATH` entries added in [Native Development Kit (NDK)](#native-development-kit-ndk) and can be put in any other directory where Cargo will find it, e.g. in particular `$HOME/.cargo/config`.
 
@@ -125,7 +125,7 @@ That's all building `libdeltachat.a`. The library is placed in the appropriate d
 
 If an error occurs the script should give a hint how to fix the actual problem. If this is the case please proceed with executing the given hint. If the `cargo` build process itself fails, please verify your [rust / cargo configuration](https://github.com/open-xchange/flutter-deltachat-core/wiki/How-To-build-libdeltachat.a-for-iOS/_edit#targets) is setup correctly.
 
-# Test rust core changes
+# Local rust core changes
 
 If you want to test Rust code which you modified locally, then you also need check out the corresponding Rust sources, preferably into the same directory:
 
