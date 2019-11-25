@@ -36,8 +36,7 @@ rustup target add aarch64-apple-ios armv7-apple-ios armv7s-apple-ios x86_64-appl
 ```
 
 ### Cargo configuration
-
-Rust needs to know where to find some Android-specific tools. These are configured in `$GIT/.cargo/config`:
+The source code of the app is distributed over several Git repositories. Currently, they expect to be checked out into the same parent directory. This parent directory will be referred to as $GIT from now on. Rust needs to know where to find some Android-specific tools. These are configured in `$GIT/.cargo/config`:
 
 ```toml
 paths = ["tokio-imap", "tokio-imap/imap-proto", "rust-imap"]
@@ -104,7 +103,7 @@ Build for Android only:
 
 Build for iOS only:
 ```
-./build-dcc.sh android
+./build-dcc.sh ios
 ```
 
 Build for both:
