@@ -74,7 +74,7 @@ Android requires an installation of the [NDK](https://developer.android.com/ndk)
 
 #### Native Development Kit (NDK)
 
-Launch the SDK Manger by selecting _Configure_/_Tools_ &rarr; _SDK Manager_. In the tab _SDK Tools_, select _NDK (Side by side)_ and install it. After the download is finished, the log window should contain a line like
+Launch the SDK Manger from within Android Studio by selecting _Configure_/_Tools_ &rarr; _SDK Manager_. In the tab _SDK Tools_, select _NDK (Side by side)_ and install it. After the download is finished, the log window should contain a line like
 
 ```
 Installing NDK (Side by side) 20.1.5948944 in /home/…/Android/Sdk/ndk/20.1.5948944
