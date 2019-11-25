@@ -17,10 +17,12 @@ $ ~ rustc --version
 rustc 1.36.0 (a53f9df32 2019-07-03)
 ```
 
-there is nothing more to do regarding Rust. Otherwise, if it's missing, execute this command in your terminal:
+there is nothing more to do regarding Rust. If no Rust installation exists please continue reading.
 
-```
-curl https://sh.rustup.rs -sSf | sh
+At the time of writing, the Rust tool-chain requires the nightly build and cross-compilation, so it cannot be installed from the package repository yet (even from sid). Instead, install `rustup` by following the instructions on <https://rustup.rs/>. When prompted, customize the installation and select the nightly toolchain. Letting `rustup` modify the `PATH` variable is not likely to work, since it modifies `$HOME/.profile`, which is not (supposed to be) used by terminal emulators in graphical environments. Instead, add the `$HOME/.cargo/bin` directory to your `PATH` manually by adding the following line to the end of your `$HOME/.bashrc`:
+
+```shell
+source "$HOME/.cargo/env"
 ```
 
 ### Targets
