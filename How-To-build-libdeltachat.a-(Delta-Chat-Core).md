@@ -79,7 +79,7 @@ Launch the SDK Manger from within Android Studio by selecting _Configure_/_Tools
 Installing NDK (Side by side) 20.1.5948944 in /home/…/Android/Sdk/ndk/20.1.5948944
 ```
 
-This installation directory, and its subdirectory `toolchains/llvm/prebuilt/linux-x86_64/bin` need to be added to your `PATH`, e.g. by adding something like the following to `$HOME/.bashrc`:
+This installation directory, and its subdirectory `toolchains/llvm/prebuilt/linux-x86_64/bin` need to be added to your `PATH` (the path differs depending on the platform, you have to adjust it accordingly, e.g. `toolchains/llvm/prebuilt/darwin-x86_64/bin` for macOS), e.g. by adding something like the following to `$HOME/.bashrc`:
 
 ```shell
 export PATH="$PATH:$HOME/Android/Sdk/ndk/20.1.5948944"
