@@ -1,7 +1,8 @@
 We use the following sources as coding guidelines.
 
-* For Java code we use the Google Java guidelines https://google.github.io/styleguide/javaguide.html
-* For Dart code we use the official dart guidelines https://www.dartlang.org/guides/language/effective-dart/documentation
+* For **Swift** code we use the official Swift guidelines https://swift.org/documentation/api-design-guidelines/
+* For **Java** code we use the Google Java guidelines https://google.github.io/styleguide/javaguide.html
+* For **Dart** code we use the official Dart guidelines https://www.dartlang.org/guides/language/effective-dart/documentation
 
 Additionally we apply the following rules.
 
@@ -14,12 +15,6 @@ Additionally we apply the following rules.
 * As Flutter uses the words build and create pretty extensively for UI handling, we should avoid those when creating methods which manage logic or states
   * Create / setup methods should start with **setup**
   * Tear down / destroy methods should start with **tearDown**
-
-### Create and destroy UI methods
-
-* As Flutter uses the words build and dispose for UI tasks, we should also do so when providing widgets
-  * Create / setup methods should start with **build**
-  * Tear down / destroy methods should start with **dispose**
 
 ## Utils
 
