@@ -39,7 +39,7 @@ If the app needs to get or set information in the Delta Chat Core (DCC) it calls
   * Implement the call in Java / Swift
   * Verify the JNI call + dc_wrapper entry / Swift call against the DCC is existing and working 
   * For now only the existing MethodChannel should get used, no new channels should get created
-  * All calls require matching constants on the Dart and Java side, to connect the calls. Avoid using inline Strings.
+  * All calls require matching constants on the Dart and native side, to connect the calls. Avoid using inline Strings.
   *  General functionality (e.g. error handling) should be added in the AbstractCallHandler.java / Method.swift or a similar helper / class in the Dart part
      *  For error checks or other often needed helper methods look into those classes instead of re-implementing functionality
 
@@ -48,8 +48,8 @@ If the app needs to get or set information in the Delta Chat Core (DCC) it calls
 If the app needs continuous information about data, e.g. for incoming new mails or to keep track of the login progress, EventChannels should get used. See (https://docs.flutter.io/flutter/services/EventChannel-class.html) for more information. For visualization please see the diagrams area below.
 
 * Calling the `addListener` method on the plugin registers a listener / listeners for a given event type
-  * The plugin keeps track of the StreamController registrations and also propagates the request via MethodChannel calls down to the native context
-  * The native plugin part pushes upcoming events on the Event Channel with the given event type. Every registered listener is notified
+  * The plugin keeps track of the StreamController registrations and delegates only relevant events (filtered by id) to the caller
+  * The native plugin part pushes all upcoming events to the EventChannel
 * Calling the removeListener method on the plugin removes the listener
   * The app should call `removeListener` in the dispose method of the listening component (https://docs.flutter.io/flutter/widgets/State/dispose.html)
 * The Dart part manages the listeners, while the native part only delegates events
