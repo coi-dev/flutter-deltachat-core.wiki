@@ -32,7 +32,7 @@ Rust needs a set of targets to build the actual core, please add the required ta
 ```
 cd delta_chat_core
 rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android x86_64-linux-android # Android
-rustup target add aarch64-apple-ios armv7-apple-ios armv7s-apple-ios x86_64-apple-ios i386-apple-ios # iOS
+rustup target add aarch64-apple-ios x86_64-apple-ios # iOS
 ```
 
 ### Cargo configuration
